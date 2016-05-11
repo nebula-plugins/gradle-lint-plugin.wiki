@@ -8,7 +8,6 @@ It assists a centralized build tools team in gently introducing and maintaining 
 - Building your own rules
   - [Writing a rule](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Writing-A-Rule)
   - [Grouping rules](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Grouping-Rules)
-  - [Dependency rules](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Dependency-Rules)
 - Rule listing
   - [Plugin renames](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Plugin-Rename-Rules)
   - [Unused dependencies](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Unused-Dependency-Rule)
