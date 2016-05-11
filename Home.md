@@ -13,4 +13,6 @@ It assists a centralized build tools team in gently introducing and maintaining 
   - [Unused dependencies](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Unused-Dependency-Rule)
   - [Duplicate classes](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Duplicate-Classes-Rule)
   - [Overridden dependency versions](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Overridden-Dependency-Version-Rule)
+  - [Unused exclude](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Unused-Exclude-Rule)
+  - [All dependency](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/All-Dependency-Rule)
   - [Rule wish list](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Rule-Wish-List)
