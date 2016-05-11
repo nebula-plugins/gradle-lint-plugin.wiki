@@ -1,5 +1,9 @@
 The unused dependency rule is an example of a complex dependency hygiene rule.
 
+To apply the rule, add:
+
+    gradleLint.rules += 'unused-dependency'
+
 The rule inspects compiled binaries emanating from your project's [source sets](https://docs.gradle.org/current/userguide/java_plugin.html#N14E7A) looking for class references, and matches those references to the dependencies that you have declared in your [dependencies](https://docs.gradle.org/current/userguide/java_plugin.html#N15632) block.
 
 Specifically, the rule makes the following adjustments to dependencies:
