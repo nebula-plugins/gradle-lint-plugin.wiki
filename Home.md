@@ -12,5 +12,5 @@ It assists a centralized build tools team in gently introducing and maintaining 
   - [Plugin renames](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Plugin-Rename-Rules)
   - [Unused dependencies](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Unused-Dependency-Rule)
   - [Duplicate classes](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Duplicate-Classes-Rule)
-  - [Overridden dependency versions](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Overridden-Dependency-Version)
+  - [Overridden dependency versions](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Overridden-Dependency-Version-Rule)
   - [Rule wish list](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Rule-Wish-List)
