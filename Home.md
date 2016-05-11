@@ -4,17 +4,15 @@ It assists a centralized build tools team in gently introducing and maintaining 
 
 ## Table of Contents
 
-- [Usage](#usage)
-- [Tasks](#tasks)
-  - [Running the linter](#running-the-linter)
-  - [Auto-fixing violations](#auto-fixing-violations)
-  - [Generating a lint report](#generating-a-lint-report)
-- [Force the linter to ignore a piece of code](#force-the-linter-to-ignore-a-piece-of-code)
-- [Building your own rules](#building-your-own-rules)
-  - [The `Rule` implementation](#the-rule-implementation)
-  - [The properties file](#the-properties-file)
-  - [Grouping rules](#grouping-rules)
-- [Rule listing](#rule-listing)
-  - [Included rules](#included-rules)
-  - [Rule wish list](#rule-wish-list)
-- [License](#license)
+- Use
+  - [Running lint and fixing violations](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Using-Lint)
+  - [Ignoring violations](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Ignoring-Violations)
+- Building your own rules
+  - [Writing a rule](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Writing-A-Rule)
+  - [Grouping rules](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Grouping-Rules)
+  - [Dependency rules](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Dependency-Rules)
+- Rule listing
+  - [Plugin renames](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Plugin-Rename-Rules)
+  - [Unused dependencies](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Unused-Dependency-Rule)
+  - [Duplicate classes](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Duplicate-Classes-Rule)
+  - [Rule wish list](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Rule-Wish-List)
