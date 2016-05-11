@@ -2,8 +2,6 @@ The Gradle Lint plugin is a pluggable and configurable linter tool for identifyi
 
 It assists a centralized build tools team in gently introducing and maintaining a standard build script style across their organization.
 
-## Table of Contents
-
 - Use
   - [Running lint and fixing violations](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Using-Lint)
   - [Ignoring violations](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Ignoring-Violations)
