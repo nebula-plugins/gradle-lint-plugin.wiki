@@ -4,11 +4,11 @@ The rule inspects compiled binaries emanating from your project's [source sets](
 
 Specifically, the rule makes the following adjustments to dependencies:
 
-# Removes unused dependencies
+1. Removes unused dependencies
   - Family-style jars like `com.amazonaws:aws-java-sdk` are removed, as they contain no code
-# Promotes transitive dependencies that are used directly by your code to explicit first order dependencies
+2. Promotes transitive dependencies that are used directly by your code to explicit first order dependencies
   - This has the side effect of breaking up family style jars like `com.amazonaws:aws-java-sdk` into the parts that you are actually using, and adding those as first order dependencies
-# Relocates dependencies to the 'correct' configuration
+3. Relocates dependencies to the 'correct' configuration
   - Webjars are moved to the `runtime` configuration
   - Jars that contain no classes AND content outside of META-INF are moved to `runtime`
   - 'xerces', 'xercesImpl', 'xml-apis' should always be runtime scoped
