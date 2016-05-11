@@ -1,9 +1,9 @@
-### Configuring 
+### Configuring
 
 To apply this plugin:
 
     plugins {
-      id 'nebula.lint' version '0.25.0'
+      id 'nebula.lint' version '0.26.1'
     }
 
 Alternatively:
@@ -19,7 +19,7 @@ Alternatively:
 
 Define which rules you would like to lint against:
 
-    gradleLint.rules = ['dependency-parentheses', 'dependency-tuple', ...]
+    gradleLint.rules = ['all-dependencies'] // add as many rules here as you'd like
 
 For an enterprise build, we recommend defining the lint rules in a `init.gradle` script or in a gradle script that is included via the Gradle `apply from` mechanism.
 
@@ -27,7 +27,7 @@ For multimodule projects, we recommend applying the plugin in an allprojects blo
 
     allprojects {
       apply plugin: 'nebula.lint'
-      gradleLint.rules = ['dependency-parentheses', 'dependency-tuple', ...]
+      gradleLint.rules = ['all-dependencies'] // add as many rules here as you'd like
     }
 
 ### Running
