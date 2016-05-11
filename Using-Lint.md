@@ -1,3 +1,37 @@
+### Configuring 
+
+To apply this plugin:
+
+    plugins {
+      id 'nebula.lint' version '0.25.0'
+    }
+
+Alternatively:
+
+    buildscript {
+      repositories { jcenter() }
+      dependencies {
+        classpath 'com.netflix.nebula:gradle-lint-plugin:latest.release'
+      }
+    }
+
+    apply plugin: 'nebula.lint'
+
+Define which rules you would like to lint against:
+
+    gradleLint.rules = ['dependency-parentheses', 'dependency-tuple', ...]
+
+For an enterprise build, we recommend defining the lint rules in a `init.gradle` script or in a gradle script that is included via the Gradle `apply from` mechanism.
+
+For multimodule projects, we recommend applying the plugin in an allprojects block:
+
+    allprojects {
+      apply plugin: 'nebula.lint'
+      gradleLint.rules = ['dependency-parentheses', 'dependency-tuple', ...]
+    }
+
+### Running
+
 When `nebula.lint` is applied, build scripts will be automatically linted by a task called `lintGradle` after the last task in the task graph executes. Results are reported in the console (with ANSI coloring when the console is a TTY).
 
 ![gradle-lint output](images/lint-output.png)
