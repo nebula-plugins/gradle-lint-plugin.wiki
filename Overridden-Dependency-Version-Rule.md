@@ -6,7 +6,7 @@ To apply the rule, add:
 
 Often, latest version conflict resolution of transitive dependencies, forces, and resolution strategies can affect dependency versions in ways that developers do not expect. This rule ensures that your first order dependency versions are specified in a way that is consistent with what was actually resolved. This is a "principal of least surprise" rule.
 
-The rule considers whether a particular version constraint could be satisfied by the resolved version, but without considering repository state.
+The rule considers whether a particular version constraint could be satisfied by the **actually** resolved version, but without considering repository state.
 
     configurations.compile {
         resolutionStrategy {
