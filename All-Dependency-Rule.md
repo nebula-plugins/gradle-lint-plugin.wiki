@@ -2,7 +2,7 @@ The all dependency rule is a composite of recommended dependency hygiene rules.
 
 To apply the rule, add:
 
-    gradleLint.rules += 'overridden-dependency-version'
+    gradleLint.rules += 'all-dependency'
 
 Currently, the all-dependency rule includes:
 
