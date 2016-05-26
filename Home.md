@@ -10,6 +10,7 @@ It assists a centralized build tools team in gently introducing and maintaining 
   - [Grouping rules](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Grouping-Rules)
 - Rule listing
   - [Plugin renames](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Plugin-Rename-Rules)
+  - [Archaic wrapper](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Archaic-Wrapper)
   - [Unused dependencies](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Unused-Dependency-Rule)
   - [Duplicate classes](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Duplicate-Classes-Rule)
   - [Overridden dependency versions](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Overridden-Dependency-Version-Rule)
