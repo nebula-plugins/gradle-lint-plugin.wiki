@@ -3,7 +3,7 @@
 To apply this plugin:
 
     plugins {
-      id 'nebula.lint' version '4.0.0'
+      id 'nebula.lint' version '5.1.0'
     }
 
 Alternatively:
