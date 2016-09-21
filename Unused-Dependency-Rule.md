@@ -23,7 +23,7 @@ The rule uses a combination of ASM (to look for direct references) and reflectio
 
 ### What about reflection?
 
-If your code refers to a dependency only via reflection, the dependency is best placed in the `runtime` configuration, but the unused dependency will not see the reference.
+If your code refers to a dependency only via reflection, the dependency is best placed in the `runtime` configuration, but the unused dependency rule will not see the reference.
 
 ### Convenience when dealing with empty family jars
 
