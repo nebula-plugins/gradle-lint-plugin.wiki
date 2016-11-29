@@ -40,6 +40,8 @@ So as not to interfere with common informational tasks, linting **does not** run
 
 For multi-project builds, the lint task will only run once, and will examine every subproject plus the root project.
 
+If you do not wish to automatically run `lintGradle` after most tasks, you can set `gradleLint.alwaysRun = false` and run it manually at your convenience.
+
 ### Auto-fixing violations
 
 Run `./gradlew fixGradleLint` (or `./gradlew fixLintGradle`, which is an alias) to automatically fix your build scripts!  The auto-fix process lists all violations and how they were fixed (when a fix was possible):
