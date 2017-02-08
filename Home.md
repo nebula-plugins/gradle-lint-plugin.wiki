@@ -5,6 +5,7 @@ It assists a centralized build tools team in gently introducing and maintaining 
 - Use
   - [Running lint and fixing violations](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Using-Lint)
   - [Ignoring violations](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Ignoring-Violations)
+  - [Overriding the rule set from a project property](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Overriding-the-Rule-Set-from-a-Project-Property)
 - Building your own rules
   - [Writing a rule](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Writing-A-Rule)
   - [Grouping rules](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Grouping-Rules)
