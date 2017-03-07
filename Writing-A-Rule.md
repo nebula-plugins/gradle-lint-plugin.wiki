@@ -26,14 +26,19 @@ We use the AST to look for the specific piece of code where `nebula.fix-jersey-b
 
 As shown above, `addBuildLintViolation` is used to indicate to the lint plugin that this block of code applying `nebula.fix-jersey-bundle` violates the rule, and the `delete` fix hint tells `fixGradleLint` that it can safely delete this code snippet.
 
-Finally, notice how we overrode the `visitApplyPlugin` method.  `GradleLintRule` implements the `GradleAstVisitor` interface which adds several convenience hooks for Gradle specific constructs to the rich set of hooks already provided by CodeNarc's `AbstractAstVisitor`, including:
+Finally, notice how we overrode the `visitApplyPlugin` method.  `GradleLintRule` adds several visitor methods to the rich set of methods already provided by Groovy's AST visitor interfaces, including:
 
 * `visitApplyPlugin(MethodCallExpression call, String plugin)`
 * `visitExtensionProperty(ExpressionStatement expression, String extension, String prop, String value)`
 * `visitExtensionProperty(ExpressionStatement expression, String extension, String prop)`
+* `visitGradlePlugin(MethodCallExpression call, String conf, GradlePlugin plugin)`
 * `visitGradleDependency(MethodCallExpression call, String conf, GradleDependency dep)`
 * `visitConfigurationExclude(MethodCallExpression call, String conf, GradleDependency exclude)`
 * `visitDependencies()`
+* `visitPlugins(MethodCallExpression call)`
+* `visitTask(MethodCallExpression call, String name, Map<String, String> args)`
+* `visitBuildscript(MethodCallExpression call)`
+* `visitGradleResolutionStrategyForce(MethodCallExpression call, String conf, Map<GradleDependency, Expression> forces)`
 
 ### Lint violation fixes
 
