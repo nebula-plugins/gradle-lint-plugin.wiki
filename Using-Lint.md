@@ -51,6 +51,10 @@ For multi-project builds, the lint task will only run once, and will examine eve
 
 If you do not wish to automatically run `lintGradle` after most tasks, you can set `gradleLint.alwaysRun = false` and run it manually at your convenience.
 
+### Running a one-off rule
+
+Run `./gradlew fixGradleLint -PgradleLint.rules=minimum-version-rule` to run a single rule (or multiple rules, comma-delimited) overriding the rule set defined in the Gradle build file itself.
+
 ### Auto-fixing violations
 
 Run `./gradlew fixGradleLint` (or `./gradlew fixLintGradle`, which is an alias) to automatically fix your build scripts!  The auto-fix process lists all violations and how they were fixed (when a fix was possible):
