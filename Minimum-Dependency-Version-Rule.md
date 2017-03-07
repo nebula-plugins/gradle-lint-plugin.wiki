@@ -8,7 +8,7 @@ To be effective, this rule requires an additional comma-delimited Gradle propert
 
 `./gradlew fixGradleLint -PgradleLint.rules=minimum-dependency-version -PgradleLint.minVersions=com.google.guava:guava:19.0`
 
-1. First-order dependencies not meeting the minimum requirements are updated:
+First-order dependencies not meeting the minimum requirements are updated:
 
 ```
 dependencies {
@@ -16,7 +16,7 @@ dependencies {
 }
 ```
 
-2. When the dependency is only a transitive and does not meet the requirements, a first-order dependency is added:
+When the dependency is only a transitive and does not meet the requirements, a first-order dependency is added:
 
 ```
 dependencies {
@@ -25,7 +25,7 @@ dependencies {
 }
 ```
 
-3. Interpolated values are replaced inline rather than where their variables are declared:
+Interpolated values are replaced inline rather than where their variables are declared:
 
 ```
 ext.GUAVA_VERSION = '18.0' // this value will NOT be changed
@@ -35,7 +35,7 @@ dependencies {
 }
 ```
 
-4. Forces preventing us from reaching the minimum version are updated:
+Forces preventing us from reaching the minimum version are updated:
 
 configurations.compile {
    resolutionStrategy {
