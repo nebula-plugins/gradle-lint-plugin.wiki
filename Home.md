@@ -14,6 +14,7 @@ It assists a centralized build tools team in gently introducing and maintaining 
   - [Archaic wrapper](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Archaic-Wrapper)
   - [Unused dependencies](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Unused-Dependency-Rule)
   - [Duplicate classes](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Duplicate-Classes-Rule)
+  - [Minimum Dependency Version Rule](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Minimum-Dependency-Version-Rule)
   - [Overridden dependency versions](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Overridden-Dependency-Version-Rule)
   - [Unused exclude](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Unused-Exclude-Rule)
   - [All dependency](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/All-Dependency-Rule)
