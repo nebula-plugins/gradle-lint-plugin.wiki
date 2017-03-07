@@ -37,13 +37,14 @@ dependencies {
 
 Forces preventing us from reaching the minimum version are updated:
 
+```
 configurations.compile {
    resolutionStrategy {
-      force 'com.google.guava:guava:18.0'
+      force 'com.google.guava:guava:18.0' // updated to 19.0
    }
 }
 
 dependencies {
-   compile 'com.google.guava:guava:latest.release' // there is a version 19.0 out
+   compile 'com.google.guava:guava:latest.release' // notice latest.release may be GREATER than 19.0
 }
-
+```
