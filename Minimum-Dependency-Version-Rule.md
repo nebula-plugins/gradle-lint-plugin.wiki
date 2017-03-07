@@ -45,8 +45,8 @@ configurations.compile {
 }
 
 dependencies {
-   // notice latest.release may be GREATER than 19.0, but we still update the force 
-   // to the minimum version
+   // notice latest.release may be GREATER than 19.0, but 
+   // we still update the force to the minimum version
    compile 'com.google.guava:guava:latest.release'
 }
 ```
