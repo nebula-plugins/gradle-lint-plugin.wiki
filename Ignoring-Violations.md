@@ -11,3 +11,11 @@ You can also be selective about which rules to ignore in the block by providing 
     gradleLint.ignore('dependency-parentheses', 'dependency-tuple') {
       // here I want to use a non-idiomatic dependency syntax, but lint for everything else
     }
+
+`gradleLint.fixme` is an alternative to `gradleLint.ignore` that expires at a defined date in the future. Once it expires, the `fixme` statement itself will be treated like a critical rule failure that will fail the build whenever any lint task is ran.
+
+    gradleLint.fixme('2020-1-1', 'dependency-parentheses') {
+      // my build script code that makes the linter suspicious...
+    }
+
+Just like `ignore`, `fixme` can either be used to ignore all lint failures or selectively by providing a list of rules to ignore after the date predicate.
