@@ -1,3 +1,5 @@
+## Ignore
+
 When you wish to force the linter to ignore a block of build script code that it believes is in violation, you can surround the code with a block like:
 
     gradleLint.ignore {
@@ -11,6 +13,8 @@ You can also be selective about which rules to ignore in the block by providing 
     gradleLint.ignore('dependency-parentheses', 'dependency-tuple') {
       // here I want to use a non-idiomatic dependency syntax, but lint for everything else
     }
+
+## Fixme
 
 `gradleLint.fixme` is an alternative to `gradleLint.ignore` that expires at a defined date in the future. Once it expires, the `fixme` statement itself will be treated like a critical rule failure that will fail the build whenever any lint task is ran.
 
