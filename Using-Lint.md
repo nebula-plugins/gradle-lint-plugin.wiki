@@ -49,7 +49,9 @@ So as not to interfere with common informational tasks, linting **does not** run
 
 For multi-project builds, the lint task will only run once, and will examine every subproject plus the root project.
 
-If you do not wish to automatically run `lintGradle` after most tasks, you can set `gradleLint.alwaysRun = false` and run it manually at your convenience.
+### Disabling automatic lint
+
+If you do not wish to automatically run `autoLintGradle` after most tasks, you can set `gradleLint.alwaysRun = false` and run it manually at your convenience. Alternatively, you can set `gradleLint.autoLintAfterFailure = false` to only run lint after a successful build.
 
 ### Running a one-off rule
 
