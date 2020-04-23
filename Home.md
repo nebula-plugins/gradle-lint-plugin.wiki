@@ -9,6 +9,7 @@ It assists a centralized build tools team in gently introducing and maintaining 
   - [Excluding rules](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Excluding-Rules)
   - [Automatic lint exection](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Automatic-lint-execution)
   - [Run critical lint rules only](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Run-critical-lint-rules-only)
+  - [Generate reports](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Generate-reports)
 - Building your own rules
   - [Writing a rule](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Writing-A-Rule)
   - [Grouping rules](https://github.com/nebula-plugins/gradle-lint-plugin/wiki/Grouping-Rules)
