@@ -1,5 +1,3 @@
-# Generate reports
-
 ## How to generate a report
 
 You can generate report from lint by:
