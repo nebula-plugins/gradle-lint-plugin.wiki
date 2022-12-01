@@ -19,4 +19,4 @@ gradleLint.criticalRules = ['all-dependency']
 
 If we have a CI stage or other batch process that we want to use to exercise the build but not fail on unused dependencies, we could add a command line property to override what it is in the build file:
 
-`./gradlew build -PgradleLint.exclude=unused-dependency`
+`./gradlew build -PgradleLint.excludedRules=unused-dependency`
